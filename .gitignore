@@ -1,0 +1,44 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Python environment and cache
+fsl_env/
+fsl_stable/
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Generated files
+*.class
+*.jar
+*.war
+*.ear
+
+# Dataset folder (large files)
+Datasets/
